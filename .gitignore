@@ -1,0 +1,13 @@
+# 屏蔽本地数据库真实密码与环境变量
+scripts/db_config.py
+.env
+
+# 屏蔽原始 CSV 数据（他人克隆后可直接跑 01_gen_raw_data.py 复现）
+data/raw/*.csv
+
+# 屏蔽 Python 缓存与本地编辑器配置
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
